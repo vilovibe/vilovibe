@@ -3,7 +3,7 @@
 I build AI systems for e-commerce teams: ad audits, back-office tools, and the agents that run them.
 
 - **Today:** lead e-commerce growth for a multi-brand fashion group. Ads, email, site and internal tools.
-- **Building:** [PerfoAds](https://perfoads.com), Google Ads audits for online stores.
+- **Building:** [PerfoAds](https://perfoads.ai), Google Ads audits for online stores.
 - **Open source:** [perfoads-mcp](https://github.com/vilovibe/perfoads-mcp), a free MCP server for Google Ads. 162 checks, and changes only with a human approval code.
 - **Before:** 8+ years in performance marketing, 150+ ad accounts, $6M+ ad spend.
 
